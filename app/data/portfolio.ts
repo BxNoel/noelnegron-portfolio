@@ -1,10 +1,12 @@
 export const siteConfig = {
   name: "Noel Negron",
-  title: "Software Engineer",
+  title: "Online Infra Software Engineer",
   company: "LinkedIn",
   email: "noelnegron03@gmail.com",
-  location: "United States",
+  location: "San Francisco Bay Area",
   bio: "Software engineer passionate about building scalable systems and delightful user experiences. Currently crafting products that connect professionals worldwide at LinkedIn.",
+  profileImage: "/34484208_Unknown.JPG",
+  profileImageAlt: "Noel Negron",
   social: {
     linkedin: "https://www.linkedin.com/in/noel-negron-26",
     github: "https://github.com/bxnoel",
@@ -15,10 +17,10 @@ export const siteConfig = {
 export const experience = [
   {
     id: "linkedin",
-    role: "Software Engineer",
+    role: "Online Infrastructure Software Engineer",
     company: "LinkedIn",
     location: "Sunnyvale, CA",
-    period: "2024 — Present",
+    period: "2026 — Present",
     description:
       "Building and maintaining backend services and infrastructure that power LinkedIn's core platform, serving millions of members globally.",
     highlights: [
@@ -33,7 +35,7 @@ export const experience = [
     role: "Software Engineering Intern",
     company: "LinkedIn",
     location: "Sunnyvale, CA",
-    period: "Summer 2023",
+    period: "Summer 2025",
     description:
       "Interned on the infrastructure team, contributing to tools and services that support LinkedIn's engineering organization.",
     highlights: [
@@ -46,9 +48,9 @@ export const experience = [
   {
     id: "previous-intern",
     role: "Software Engineering Intern",
-    company: "Tech Company",
-    location: "Remote",
-    period: "Summer 2022",
+    company: "Microsoft",
+    location: "Redmond, WA",
+    period: "Summer 2024",
     description:
       "Built full-stack features for a consumer-facing web application, working closely with a mentor on production code.",
     highlights: [
@@ -64,9 +66,9 @@ export const education = [
   {
     id: "university",
     degree: "B.S. Computer Science",
-    school: "Columbia University",
-    location: "City, State",
-    period: "2020 — 2024",
+    school: "Columbia Uniersity",
+    location: "NY, New York",
+    period: "2022 — 2026",
     highlights: [
       "Relevant coursework: Data Structures, Algorithms, Distributed Systems, Machine Learning",
       "Teaching Assistant for Introduction to Programming",

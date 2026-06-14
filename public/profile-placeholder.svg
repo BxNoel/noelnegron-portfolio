@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none">
+  <rect width="480" height="480" rx="24" fill="#EFF6FF"/>
+  <rect x="24" y="24" width="432" height="432" rx="16" stroke="#BFDBFE" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="240" cy="188" r="64" fill="#DBEAFE"/>
+  <path d="M120 360c0-66.27 53.73-120 120-120s120 53.73 120 120" fill="#DBEAFE"/>
+  <text x="240" y="408" text-anchor="middle" fill="#2563EB" font-family="system-ui, sans-serif" font-size="18" font-weight="500">Your photo</text>
+</svg>
